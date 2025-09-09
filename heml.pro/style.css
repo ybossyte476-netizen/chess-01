@@ -1,0 +1,233 @@
+                .container {
+                    max-width: 1320PX;
+                    margin: 0 auto;
+                }
+                
+                 :root {
+                    --black: rgb(0, 0, 0);
+                    --white: #ffffff;
+                }
+                
+                * {
+                    margin: 0;
+                    padding: 0;
+                    box-sizing: border-box;
+                    font-family: Arial, Helvetica, sans-serif;
+                }
+                /*  Header section */
+                
+                header {
+                    height: 850px;
+                    background: url("./img/S__4513799.jpg") no-repeat center center;
+                    background-repeat: no-repeat;
+                    width: 100%;
+                    background-size: cover;
+                    nav {
+                        .nav-wrapper {
+                            position: relative;
+                            height: 200px;
+                            display: flex;
+                            justify-content: flex-end;
+                        }
+                    }
+                    .discount-title {
+                        .discount-title-wrapper {
+                            color: #ffffff;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            text-align: center;
+                            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+                            .discount-title-box {
+                                max-width: clamp(20REM, 80%, 55rem);
+                                margin: 0.65rem auto;
+                                h1 {
+                                    font-size: clamp(2rem, 10VW, 6.85rem);
+                                    text-transform: uppercase;
+                                }
+                                p {
+                                    font-size: clamp(1rem, 10VW, 1.87rem);
+                                }
+                            }
+                        }
+                    }
+                }
+                /* chess piece movement section */
+                
+                .chess-piece-movement {
+                    background: url("./img/S__4513802.jpg");
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                    height: 800px;
+                    color: var(--black);
+                    overflow: hidden;
+                    .chess-piece-movement-title {
+                        margin: 3rem 0;
+                        text-align: center;
+                        h2 {
+                            font-size: clamp(2rem, 10VW, 3.875rem);
+                            text-transform: uppercase;
+                        }
+                    }
+                }
+                
+                .chess-piece-movement-grid {
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                    justify-items: center;
+                    transform: translate(30px);
+                    gap: 20px;
+                    h3 {
+                        font-size: clamp(2rem, 10VW, 2rem);
+                        margin: 1rem 0;
+                        text-align: center;
+                        transform: translate(-25px)
+                    }
+                }
+                
+                .chess-piece-movement-item img {
+                    height: 80%;
+                    width: 80%;
+                    border-radius: 25px;
+                    position: relative;
+                    transition: .4s;
+                    position: relative;
+                }
+                
+                .chess-piece-movement-item {
+                    width: 300px;
+                    height: 300px;
+                    align-items: center;
+                    justify-content: center;
+                }
+                
+                .chess-piece-movement-item img:hover {
+                    transform: translateY(-15px);
+                }
+                
+                .menu {
+                    display: flex;
+                    list-style: none;
+                    li {
+                        margin-top: 50px;
+                        margin-left: 50px;
+                    }
+                    a {
+                        color: var(--white);
+                        text-decoration: none;
+                        font-size: 25px;
+                    }
+                    a:hover {
+                        color: aqua;
+                    }
+                }
+                /* bobby fischer section */
+                
+                .Bobby {
+                    background: url(./img/123.jpg);
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                    height: 850px;
+                    .Bobby-wrapper {
+                        display: flex;
+                        align-items: center;
+                        height: 800px;
+                        .Boby-box {
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            width: 100%;
+                            .Bobby-img {
+                                img {
+                                    width: 600px;
+                                    height: auto;
+                                }
+                            }
+                            .Bobby-info {
+                                max-width: 580px;
+                                width: 100%;
+                                color: var(--white);
+                                padding: 1rem;
+                                h2 {
+                                    font-size: 65px;
+                                    text-transform: uppercase;
+                                }
+                                p {
+                                    font-size: 30px;
+                                    margin-top: 2rem;
+                                    color: rgb(255, 253, 253);
+                                    line-height: 1.8;
+                                    letter-spacing: 0.5px;
+                                }
+                                .Bobby-btn {
+                                    background-color: #000000;
+                                    color: #FFFFFF;
+                                    max-width: 20rem;
+                                    width: 100%;
+                                    height: 4rem;
+                                    display: inline-flex;
+                                    justify-content: center;
+                                    align-items: center;
+                                    text-transform: uppercase;
+                                    font-weight: bold;
+                                    text-decoration: none;
+                                    border-radius: 25px;
+                                    margin-top: 3.75rem;
+                                    font-size: 25px;
+                                    transform: translate(77px)
+                                }
+                            }
+                        }
+                    }
+                }
+                /* board section */
+                
+                .board {
+                    background: url(./img/S__4513802.jpg);
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                    height: 850px;
+                    .board-info {
+                        text-align: center;
+                        margin: 3rem 0;
+                        h2 {
+                            font-size: clamp(2rem, 10VW, 3.875rem);
+                            text-transform: uppercase;
+                            color: #000000;
+                        }
+                        p {
+                            font-size: 35px;
+                            margin-top: 2rem;
+                            color: rgb(0, 0, 0);
+                            line-height: 1.8;
+                            letter-spacing: 0.5px;
+                        }
+                    }
+                    .moko {
+                        display: flex;
+                        align-items: center;
+                        gap: 150px;
+                        img {
+                            width: 450px;
+                            height: auto;
+                            margin-left: 100px;
+                        }
+                        .boardtoy {
+                            background-color: #000000;
+                            color: #FFFFFF;
+                            max-width: 30rem;
+                            width: 100%;
+                            height: 4rem;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            text-transform: uppercase;
+                            font-weight: bold;
+                            text-decoration: none;
+                            border-radius: 25px;
+                            margin-top: 3.75rem;
+                            font-size: 30px;
+                            transform: translate(77px);
+                        }
+                    }
+                }
